@@ -1,0 +1,19 @@
+Database
+employee
+Tables
+Departments
+Location
+Employees
+Concepts Used
+CREATE
+ALTER
+RENAME
+TRUNCATE
+DROP
+PRIMARY KEY
+FOREIGN KEY
+NOT NULL
+UNIQUE
+AUTO_INCREMENT
+CHECK
+DEFAULT
